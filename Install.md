@@ -1,0 +1,1 @@
+You can using pip : `pip install pythainlp`
