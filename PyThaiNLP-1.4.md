@@ -1,5 +1,7 @@
 # User manual PyThaiNLP 1.4
 
+> This is old docs of PyThaiNLP. Please read new docs. https://github.com/PyThaiNLP/pythainlp/wiki/Docs
+
 ## API
 
 ### Thai segment
