@@ -10,6 +10,10 @@ We are removing sentiment analysis in PyThaiNLP 2.0 https://github.com/PyThaiNLP
 
 from `pythainlp.ner.thainer` to `pythainlp.tag.named_entity.ThaiNameTagger`
 
+## MetaSound
+
+from `pythainlp.MetaSound.MetaSound(name)` to `pythainlp.soundex.metasound(name)`
+
 ## Corpus
 
 TODO
