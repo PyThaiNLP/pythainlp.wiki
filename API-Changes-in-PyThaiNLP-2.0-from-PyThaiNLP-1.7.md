@@ -15,6 +15,11 @@ We are removing sentiment analysis in PyThaiNLP 2.0 https://github.com/PyThaiNLP
 
 from `pythainlp.collation.collation` to `pythainlp.util.collate`
 
+## change
+
+- from `pythainlp.change.texttothai` to `pythainlp.util.thai_to_eng`
+- from `pythainlp.change.texttoeng` to `pythainlp.util.eng_to_thai`
+
 ## rank
 
 from `pythainlp.rank.rank` to `pythainlp.util.rank`
