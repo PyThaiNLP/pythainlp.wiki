@@ -11,6 +11,22 @@ We are removing sentiment analysis in PyThaiNLP 2.0 https://github.com/PyThaiNLP
 
 - from `pythainlp.romanization.romanization` to `pythainlp.transliterate.romanize`
 
+## collation
+
+from `pythainlp.collation.collation` to `pythainlp.util.collate`
+
+## rank
+
+from `pythainlp.rank.rank` to `pythainlp.util.rank`
+
+## number
+
+- from `pythainlp.number.thai_num_to_num` to `pythainlp.util.thai_digit_to_arabic_digit`
+- from `pythainlp.number.num_to_thai_num` to `pythainlp.util.arabic_digit_to_thai_digit`
+- from `pythainlp.number.num_to_text` to `pythainlp.util.num_to_thaiword`
+- from `pythainlp.number.text_to_num` to `pythainlp.util.text_to_arabic_digit`
+- from `pythainlp.number.numtowords` to `pythainlp.util.num_to_thaiword`
+
 ## Named Entity Recognition
 
 from `pythainlp.ner.thainer` to `pythainlp.tag.named_entity.ThaiNameTagger`
