@@ -16,4 +16,8 @@ from `pythainlp.MetaSound.MetaSound(name)` to `pythainlp.soundex.metasound(name)
 
 ## Corpus
 
+### stopword
+
+from `pythainlp.corpus.stopwords.words("thai")` to `pythainlp.corpus.common.thai_stopwords()`
+
 TODO
