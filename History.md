@@ -24,6 +24,7 @@
 - @korakot (พี่ป๋อง) เข้ามาร่วมพัฒนา
 - @cstorm125 (พี่ชารินทร์) เข้ามาร่วมพัฒนา
 - 19 ตุลาคม [ประกวดหาโลโก้ PyThaiNLP ที่กลุ่ม Thai NLP](https://www.facebook.com/groups/thainlp/permalink/474262752955220/)
+- [เพิ่ม PyThaiNLP เข้าไปยัง spaCy](https://www.facebook.com/groups/thainlp/permalink/462233084158187/) ทำให้ spaCy รองรับภาษาไทย 
 ## 2018
 - ก่อตั้งทีม PyThaiNLP และย้าย GitHub จากเดิมที่อยู่ใน GitHub @wannaphongcom ออกมาเป็น @PyThaiNLP
 - @petetanru เข้ามาช่วยปรับปรุงเอกสาร
