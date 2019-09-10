@@ -26,7 +26,12 @@
 - 19 ตุลาคม [ประกวดหาโลโก้ PyThaiNLP ที่กลุ่ม Thai NLP](https://www.facebook.com/groups/thainlp/permalink/474262752955220/)
 ## 2018
 - ก่อตั้งทีม PyThaiNLP และย้าย GitHub จากเดิมที่อยู่ใน GitHub @wannaphongcom ออกมาเป็น @PyThaiNLP
+- @petetanru เข้ามาช่วยปรับปรุงเอกสาร
 - 12 กรกฎาคม Thai NLP Meetup #1
+- Thai NLP Meetup 1 - 5
+## 2019
+- @bact พี่อาร์ท เข้ามาช่วยปรับปรุงโมดูล PyThaiNLP และเข้ามาร่วมพัฒนาในทีม PyThaiNLP
+- 1 เมษายน PyThaiNLP 2.0
 
 **กำลังรอเพิ่มเติมข้อมูล**
 
