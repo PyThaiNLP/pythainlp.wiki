@@ -20,6 +20,7 @@
 - 23 มิถุนายน เริ่มต้นพัฒนา PyThaiNLP
 - 10 กรกฎาคม แจกจ่ายรุ่นแรก PyThaiNLP 0.0.4
 ## 2017
+- 4 มกราคม PyThaiNLP 1.0
 - 19 พฤษภาคม ก่อตั้งกลุ่ม Thai NLP บน Facebook จากการพูดคุยกันในกลุ่ม Thailand Deep Learning
 - @korakot (พี่ป๋อง) เข้ามาร่วมพัฒนา
 - @cstorm125 (พี่ชารินทร์) เข้ามาร่วมพัฒนา
@@ -33,6 +34,7 @@
 ## 2019
 - @bact พี่อาร์ท เข้ามาช่วยปรับปรุงโมดูล PyThaiNLP และเข้ามาร่วมพัฒนาในทีม PyThaiNLP
 - 1 เมษายน PyThaiNLP 2.0
+- 15 มิถุนายน [How pyThaiNLP's thai2fit Outperforms Google's BERT: State-of-the-Art Thai Text Classification and Beyond - Charin](https://www.youtube.com/watch?v=7ieyWlTHmdk)
 
 **กำลังรอเพิ่มเติมข้อมูล**
 
