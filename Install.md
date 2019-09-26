@@ -22,6 +22,7 @@ $ pip install pythainlp[extra1,extra2,...]
 
 where ```extras``` can be
   - ```artagger``` (to support artagger part-of-speech tagger)*
+  - ```attacut``` Fast and Reasonably Accurate Word Tokenizer for Thai (**6x faster than DeepCut**)
   - ```deepcut``` (to support deepcut machine-learnt tokenizer)
   - ```icu``` (for ICU support in transliteration and tokenization)
   - ```ipa``` (for International Phonetic Alphabet support in transliteration)
