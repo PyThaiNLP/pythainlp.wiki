@@ -54,7 +54,7 @@
 - @heytitle เข้ามาช่วยปรับปรุงโมดูล, ทำ benchmark ตัวตัดคำ, ทำตัวตัดคำ [AttaCut](https://github.com/pythainlp/attacut) และเข้ามาร่วมทีม PyThaiNLP
 - 1 เมษายน [PyThaiNLP 2.0](https://github.com/PyThaiNLP/pythainlp/releases/tag/2.0)
 - 15 มิถุนายน [How PyThaiNLP's thai2fit Outperforms Google's BERT: State-of-the-Art Thai Text Classification and Beyond - Charin](https://www.youtube.com/watch?v=7ieyWlTHmdk)
-- 25 ก.ค. [Thai NLP Meetup #6](https://www.thainlp.org/2019/07/11/thai-nlp-meetup-6/)
+- 25 ก.ค. [Thai NLP Meetup #6](https://www.thainlp.org/2019/07/11/thai-nlp-meetup-6/) @ AIS Design Center, Emporium
   - Building the Internet of Minds - Michael Dyrvig, K2 Venture Capital
   - Speeding up Thai Word Segmentation with Syllable Embedding - Pattarawat Chormai
 - 9 ธันวาคม นำเสนอ AttaCut ที่ NeurIPS 2019 - [AttaCut: A Fast and Accurate Neural Thai Word Segmenter](https://arxiv.org/abs/1911.07056)
