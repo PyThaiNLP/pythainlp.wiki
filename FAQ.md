@@ -22,8 +22,12 @@ A: [Contributing to PyThaiNLP](https://github.com/PyThaiNLP/pythainlp/blob/dev/C
 
 A: PyThaiNLP เป็นโครงการพัฒนาวงการประมวลผลภาษาไทย โดยมีโมดูล PyThaiNLP เป็นโครงการซอฟต์แวร์หลักสำหรับงานประมวลผลภาษาไทยด้วยภาษาไพทอน โดยสัญญาอนุญาตของรหัสใน PyThaiNLP เป็น [Apache License 2.0](https://github.com/PyThaiNLP/pythainlp/blob/dev/LICENSE) สามารถนำไปใช้งานทั้งส่วนตัวและเพื่อการค้าได้โดยไม่มีค่าใช้จ่าย สัญญาอนุญาตของชุดข้อมูล (dataset) ที่สร้างโดยโครงการ PyThaiNLP ใช้สัญญาอนุญาตครีเอทีฟคอมมอนส์แบบแสดงที่มา-อนุญาตแบบเดียวกัน 4.0 ส่วนสัญญาอนุญาตของชุดข้อมูลอื่นๆ ที่โครงการเผยแพร่ต่อ เป็นตามที่ระบุไว้ในชุดข้อมูลนั้นๆ
 
-### Q: ความเป็นมาและประวัติของ PyThaiNLP เป็นมาอย่างไร ?
+### Q: PyThaiNLP มีความเป็นมาอย่างไร
 
 A: ดูรายละเอียดได้ที่ [History](https://github.com/PyThaiNLP/pythainlp/wiki/History)
+
+### Q: จะช่วยพัฒนา PyThaiNLP ได้อย่างไร
+
+A: ดูแนวทางการช่วยพัฒนาที่ [Contributing to PyThaiNLP](https://github.com/PyThaiNLP/pythainlp/blob/dev/CONTRIBUTING.md)
 
 ...รอเพิ่มเติมข้อมูล...
