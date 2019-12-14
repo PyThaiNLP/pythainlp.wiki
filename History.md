@@ -30,18 +30,35 @@
 - [เพิ่ม PyThaiNLP เข้าไปยัง spaCy](https://www.facebook.com/groups/thainlp/permalink/462233084158187/) ทำให้ spaCy รองรับภาษาไทย
 
 ### 2018
-- ก่อตั้งทีม PyThaiNLP และย้าย GitHub จากเดิมที่อยู่ใน GitHub @wannaphongcom ออกมาเป็น @PyThaiNLP
+- ก่อตั้งทีม PyThaiNLP และย้าย GitHub จาก @wannaphongcom มาที่ @PyThaiNLP
 - @petetanru เข้ามาช่วยปรับปรุงเอกสาร
-- 12 กรกฎาคม Thai NLP Meetup #1
-- Thai NLP Meetup 1 - 5
+- 12 กรกฎาคม Thai NLP Meetup #1 @ SCB Abacus
+  - Blog: [wannaphong](https://blog.wannaphong.com/2018/07/meetup-thai-nlp-meetup.html), [SCB Abacus](https://scbabacus.com/news/thai-nlp-meetup-at-scb-abacus/)
+- 17 ส.ค. [Thai NLP Meetup #2](https://www.thainlp.org/2018/08/07/thai-nlp-meetup-2/) @ สถาบันการจัดการปัญญาภิวัฒน์ 
+  - Challenges of NLP for Social Media Monitoring - ปริญญา สงวนสัตย์
+  - Google Speech-to-Text API and How to Make It Work - กรกฎ เชาวะวณิช
+  - Deploying Speech Recognition for Consumers - Carl Goodier
+- 19 ก.ย. [Thai NLP Meetup #3](https://www.thainlp.org/2018/09/08/thai-nlp-meetup-3/) @ อาคาร 100 ปี วิศวฯ จุฬา
+  - การจัดการฐานข้อมูลและภาษาไทยของพันทิป.คอม - นที นิรนาทล้ำพงศ์, วิศวกร พันทิป.คอม
+  - สร้างตัวรู้จำเสียงพูดอัตโนมัติ (ASR) ด้วยเครื่องมือโอเพนซอร์ส (Kaldi) - เอกพล ช่วงสุวนิช, อาจารย์คณะวิศวกรรมศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย
+- 25 ต.ค. [Thai NLP Meetup #4](https://www.thainlp.org/2018/10/04/thai-nlp-meetup-4/) @ True Voice, CP Tower 2
+  – Mari and True Voice - ณัฏฐโพธ กุศลาไสยานนท์, True Voice
+  – Regular Expression กับภาษาไทย - กรกฎ เชาวะวณิช, Senior Data Scientist at True
+  - Scrapy - web scraping tools ดึงข้อมูลจากเว็บมาใช้เพื่อการศึกษา - พสธร สุวรรณศรี, Data Scientist at True
+- 22 พ.ย. [Thai NLP Meetup #5](https://www.thainlp.org/2018/11/16/thai-nlp-meetup-5/) @ อาคารมหาจักรีสิรินธร อักษร จุฬา
+  – Knowledge Graph Creation and Infrastructure - อรรถพล ธำรงรัตนฤทธิ์ แห่งภาควิชาภาษาศาสตร์ คณะอักษรศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย
+  – Thai2fit: Lightning-fast ULMFit for Thai Using QRNN - ชารินทร์ พลภาณุมาศ, PyThaiNLP
 
 ### 2019
 - @bact พี่อาท เข้ามาช่วยปรับปรุงโมดูล PyThaiNLP และเข้ามาร่วมพัฒนาในทีม PyThaiNLP
 - @heytitle เข้ามาช่วยปรับปรุงโมดูล, ทำ benchmark ตัวตัดคำ, ทำตัวตัดคำ [AttaCut](https://github.com/pythainlp/attacut) และเข้ามาร่วมทีม PyThaiNLP
-- 1 เมษายน PyThaiNLP 2.0
+- 1 เมษายน [PyThaiNLP 2.0](https://github.com/PyThaiNLP/pythainlp/releases/tag/2.0)
 - 15 มิถุนายน [How PyThaiNLP's thai2fit Outperforms Google's BERT: State-of-the-Art Thai Text Classification and Beyond - Charin](https://www.youtube.com/watch?v=7ieyWlTHmdk)
+- 25 ก.ค. [Thai NLP Meetup #6](https://www.thainlp.org/2019/07/11/thai-nlp-meetup-6/)
+  - Building the Internet of Minds - Michael Dyrvig, K2 Venture Capital
+  - Speeding up Thai Word Segmentation with Syllable Embedding - Pattarawat Chormai
 - 9 ธันวาคม นำเสนอ AttaCut ที่ NeurIPS 2019 - [AttaCut: A Fast and Accurate Neural Thai Word Segmenter](https://arxiv.org/abs/1911.07056)
-- 10 ธันวาคม PyThaiNLP 2.1
+- 10 ธันวาคม [PyThaiNLP 2.1](https://github.com/PyThaiNLP/pythainlp/releases/tag/2.1)
 
 **กำลังรอเพิ่มเติมข้อมูล**
 
