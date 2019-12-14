@@ -37,10 +37,10 @@
 
 ### 2019
 - @bact พี่อาท เข้ามาช่วยปรับปรุงโมดูล PyThaiNLP และเข้ามาร่วมพัฒนาในทีม PyThaiNLP
-- @heytitle เข้ามาช่วยปรับปรุงโมดูล, ทำ benchmark ตัวตัดคำ, ทำตัวตัดคำ attacut และเข้ามาร่วมทีม PyThaiNLP
+- @heytitle เข้ามาช่วยปรับปรุงโมดูล, ทำ benchmark ตัวตัดคำ, ทำตัวตัดคำ [AttaCut](https://github.com/pythainlp/attacut) และเข้ามาร่วมทีม PyThaiNLP
 - 1 เมษายน PyThaiNLP 2.0
-- 15 มิถุนายน [How pyThaiNLP's thai2fit Outperforms Google's BERT: State-of-the-Art Thai Text Classification and Beyond - Charin](https://www.youtube.com/watch?v=7ieyWlTHmdk)
-- 9 ธันวาคม นำเสนอ AttaCut ที่ NeurIPS 2019 https://arxiv.org/abs/1911.07056
+- 15 มิถุนายน [How PyThaiNLP's thai2fit Outperforms Google's BERT: State-of-the-Art Thai Text Classification and Beyond - Charin](https://www.youtube.com/watch?v=7ieyWlTHmdk)
+- 9 ธันวาคม นำเสนอ AttaCut ที่ NeurIPS 2019 - [AttaCut: A Fast and Accurate Neural Thai Word Segmenter](https://arxiv.org/abs/1911.07056)
 - 10 ธันวาคม PyThaiNLP 2.1
 
 **กำลังรอเพิ่มเติมข้อมูล**
