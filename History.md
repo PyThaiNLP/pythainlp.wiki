@@ -52,6 +52,7 @@
 ### 2019
 - @bact พี่อาท เข้ามาช่วยปรับปรุงโมดูล PyThaiNLP และเข้ามาร่วมพัฒนาในทีม PyThaiNLP
 - @heytitle เข้ามาช่วยปรับปรุงโมดูล, ทำ benchmark ตัวตัดคำ, ทำตัวตัดคำ [AttaCut](https://github.com/pythainlp/attacut) และเข้ามาร่วมทีม PyThaiNLP
+- @artificiala เข้ามาร่วมทีม PyThaiNLP โดยได้รับการสนับสนุนจากทาง VISTEC-depa Thailand AI Research Institute
 - 1 เมษายน [PyThaiNLP 2.0](https://github.com/PyThaiNLP/pythainlp/releases/tag/2.0)
 - 15 มิถุนายน [How PyThaiNLP's thai2fit Outperforms Google's BERT: State-of-the-Art Thai Text Classification and Beyond - Charin](https://www.youtube.com/watch?v=7ieyWlTHmdk)
 - 25 ก.ค. [Thai NLP Meetup #6](https://www.thainlp.org/2019/07/11/thai-nlp-meetup-6/) @ AIS Design Center, Emporium
