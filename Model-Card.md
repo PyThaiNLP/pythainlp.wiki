@@ -11,6 +11,7 @@ It's a model card of PyThaiNLP.
 - Model date : 2020-10-03
 - Model version : 0.2
 - PyThaiNLP version : 2.2.4 +
+- GitHub : https://github.com/PyThaiNLP/pythainlp/pull/479
 - CRF Model
 - License : CC0
 
