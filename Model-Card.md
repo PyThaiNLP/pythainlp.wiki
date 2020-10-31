@@ -6,6 +6,7 @@ It's a model card of PyThaiNLP.
 - Developer : Wannaphong Phatthiyaphaibun
 - Model date : 2020-10-03
 - Model version : 0.2
+- PyThaiNLP version : 2.2.4 +
 - CRF Model
 - License : CC0
 
