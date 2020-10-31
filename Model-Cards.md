@@ -8,13 +8,13 @@ These model cards contain technical details of the models developed and used in 
 ## LST20 CLS
 ### v0.2
 **Model Details**
-- Developer : Wannaphong Phatthiyaphaibun
-- Model date : 2020-10-03
-- Model version : 0.2
-- PyThaiNLP version : 2.2.4 +
-- GitHub : https://github.com/PyThaiNLP/pythainlp/pull/479
+- Developer: Wannaphong Phatthiyaphaibun
+- Model date: 2020-10-03
+- Model version: 0.2
+- Used in PyThaiNLP version: 2.2.4 +
+- GitHub: https://github.com/PyThaiNLP/pythainlp/pull/479
 - CRF Model
-- License : CC0
+- License: CC0
 
 **Intended Use**
 - Segmenting Thai text into clauses (smaller than a sentence but bigger than a word)
@@ -58,13 +58,13 @@ no ideas
 ## Thai NER
 ### v1.4
 **Model Details**
-- Developer : Wannaphong Phatthiyaphaibun
-- Model date : 2020-5-21
-- Model version : 1.4
-- PyThaiNLP version : 2.2 +
+- Developer: Wannaphong Phatthiyaphaibun
+- Model date: 2020-5-21
+- Model version: 1.4
+- Used in PyThaiNLP version: 2.2 +
 - CRF Model
-- License : CC0
-- GitHub for Thai NER 1.4 (Data and train notebook) : https://github.com/wannaphong/thai-ner/tree/master/model/1.4
+- License: CC0
+- GitHub for Thai NER 1.4 (Data and train notebook): https://github.com/wannaphong/thai-ner/tree/master/model/1.4
 
 **Intended Use**
 - Named-Entity Tagging for Thai.
@@ -123,7 +123,6 @@ no ideas
 
 **Caveats and Recommendations**
 
-- The user must perform word segmentation first before using this model.
 - Thai text only
 
 [^ Back to top](#index)
