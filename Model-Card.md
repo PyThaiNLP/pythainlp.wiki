@@ -1,5 +1,9 @@
 It's a model card of PyThaiNLP.
 
+## Index
+- [LST20 CLS](#lst20-cls)
+- [Thai NER](#thai-ner)
+
 ## LST20 CLS
 ### v0.2
 **Model Details**
@@ -46,6 +50,8 @@ no ideas
 
 - You should segmente words before use.
 - Thai text only
+
+[^ Back to top](#index)
 
 ## Thai NER
 ### v1.4
@@ -117,3 +123,5 @@ no ideas
 
 - You should segmente words before use.
 - Thai text only
+
+[^ Back to top](#index)
