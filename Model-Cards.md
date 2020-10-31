@@ -1,4 +1,7 @@
-It's a model card of PyThaiNLP.
+# PyThaiNLP's Model Cards
+
+These model cards contain technical details of the models developed and used in PyThaiNLP.
+
 
 ## Index
 - [LST20 CLS](#lst20-cls)
@@ -16,7 +19,7 @@ It's a model card of PyThaiNLP.
 - License : CC0
 
 **Intended Use**
-- Segmenting Thai text into clauses (smaller than sentence, bigger than word)
+- Segmenting Thai text into clauses (smaller than a sentence but bigger than a word)
 - Not suitable for other language or non-news domain.
 
 **Factors**
@@ -49,7 +52,7 @@ no ideas
 
 **Caveats and Recommendations**
 
-- You should segmente words before use.
+- The user must perform word segmentation first before using this model.
 - Thai text only
 
 [^ Back to top](#index)
@@ -122,7 +125,7 @@ no ideas
 
 **Caveats and Recommendations**
 
-- You should segmente words before use.
+- The user must perform word segmentation first before using this model.
 - Thai text only
 
 [^ Back to top](#index)
