@@ -4,6 +4,7 @@ These model cards contain technical details of the models developed and used in 
 ## Index
 - [LST20 CLS](#lst20-cls)
 - [Thai NER](#thai-ner)
+- [Part of speech](#part-of-speech)
 
 ## LST20 CLS
 ### v0.2
@@ -124,5 +125,43 @@ no ideas
 **Caveats and Recommendations**
 
 - Thai text only
+
+## Part of speech
+### orchid perceptron
+**Model Details**
+- Developer: Wannaphong Phatthiyaphaibun
+- Model date: 2018-5-15
+- Model version: 1.0
+- Used in PyThaiNLP version: 1.7 +
+- CRF Model
+- License: CC0
+- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_orchid_postag_pythainlp.ipynb
+
+**Intended Use**
+- Part of speech for Thai.
+- Not suitable for other language or other domain of orchid corpus.
+
+**Factors**
+- Based on known problems with thai natural Language processing.
+
+**Metrics**
+- Evaluation metrics include precision, recall and f1-score.
+
+**Training Data**
+Orchid Corpus
+
+**Evaluation Data**
+Orchid Corpus
+
+**Quantitative Analyses**
+
+No data
+
+**Ethical Considerations**
+no ideas
+
+**Caveats and Recommendations**
+
+- Thai word token only
 
 [^ Back to top](#index)
