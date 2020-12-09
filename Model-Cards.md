@@ -133,7 +133,7 @@ no ideas
 - Model date: 2018-5-15
 - Model version: 1.0
 - Used in PyThaiNLP version: 1.7 +
-- CRF Model
+- perceptron model
 - License: CC0
 - train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_orchid_postag_pythainlp.ipynb
 
