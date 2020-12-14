@@ -1,4 +1,4 @@
-`newmm` is a code name for The next maximal matching engine on PyThaiNLP. (It's not real word tokenizer engine.) It is a default of `pythainlp.word_tokenize`. Now, `newmm` is `onecut` engine.
+`newmm` is a code name for The next maximal matching engine on PyThaiNLP. (It's not real name of word tokenizer engine.) It is a default of `pythainlp.word_tokenize`. Now, `newmm` is `onecut` engine.
 
 
 
