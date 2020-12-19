@@ -14,6 +14,10 @@ A: PyThaiNLP code uses Apache Software License 2.0. Corpus data created by PyTha
 
 A: [Contributing to PyThaiNLP](https://github.com/PyThaiNLP/pythainlp/blob/dev/CONTRIBUTING.md)
 
+### Q: What is `newmm` tokenization?
+
+A: https://github.com/PyThaiNLP/pythainlp/wiki/newmm-tokenization
+
 ## ภาษาไทย
 
 คำถามที่พบบ่อยเกี่ยวกับ PyThaiNLP
@@ -29,5 +33,9 @@ A: ดูรายละเอียดได้ที่ [History](https://gith
 ### Q: จะช่วยพัฒนา PyThaiNLP ได้อย่างไร
 
 A: ดูแนวทางการช่วยพัฒนาที่ [Contributing to PyThaiNLP](https://github.com/PyThaiNLP/pythainlp/blob/dev/CONTRIBUTING.md)
+
+### Q: ตัวตัดคำ newmm คืออะไร?
+
+A: https://github.com/PyThaiNLP/pythainlp/wiki/newmm-tokenization
 
 ...รอเพิ่มเติมข้อมูล...
