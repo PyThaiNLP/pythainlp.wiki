@@ -8,7 +8,7 @@ A: PyThaiNLP is a Python library for Thai natural language processing. The libra
 
 ### Q: What license does PyThaiNLP use?
 
-A: PyThaiNLP code uses Apache Software License 2.0. Corpus data created by PyThaiNLP project use Creative Commons Attribution-ShareAlike 4.0 International License. For other corpus that may included with PyThaiNLP distribution, please refer to Corpus License.
+A: PyThaiNLP code uses Apache Software License 2.0. Corpus data created by PyThaiNLP project use [Creative Commons Zero 1.0 Universal Public Domain Dedication License (CC0)](https://creativecommons.org/publicdomain/zero/1.0/). For other corpus that may included with PyThaiNLP distribution, please refer to [Corpus License](https://github.com/PyThaiNLP/pythainlp/blob/dev/pythainlp/corpus/corpus_license.md).
 
 ### Q: How can I contribute to PyThaiNLP development?
 
@@ -24,7 +24,7 @@ A: https://github.com/PyThaiNLP/pythainlp/wiki/newmm-tokenization
 
 ### Q: PyThaiNLP คืออะไร มีลิขสิทธิ์หรือค่าใช้จ่ายในการใช้ไหม
 
-A: PyThaiNLP เป็นโครงการพัฒนาวงการประมวลผลภาษาไทย โดยมีโมดูล PyThaiNLP เป็นโครงการซอฟต์แวร์หลักสำหรับงานประมวลผลภาษาไทยด้วยภาษาไพทอน โดยสัญญาอนุญาตของรหัสใน PyThaiNLP เป็น [Apache License 2.0](https://github.com/PyThaiNLP/pythainlp/blob/dev/LICENSE) สามารถนำไปใช้งานทั้งส่วนตัวและเพื่อการค้าได้โดยไม่มีค่าใช้จ่าย สัญญาอนุญาตของชุดข้อมูล (dataset) ที่สร้างโดยโครงการ PyThaiNLP ใช้สัญญาอนุญาตครีเอทีฟคอมมอนส์แบบแสดงที่มา-อนุญาตแบบเดียวกัน 4.0 ส่วนสัญญาอนุญาตของชุดข้อมูลอื่นๆ ที่โครงการเผยแพร่ต่อ เป็นตามที่ระบุไว้ในชุดข้อมูลนั้นๆ
+A: PyThaiNLP เป็นโครงการพัฒนาวงการประมวลผลภาษาไทย โดยมีโมดูล PyThaiNLP เป็นโครงการซอฟต์แวร์หลักสำหรับงานประมวลผลภาษาไทยด้วยภาษาไพทอน โดยสัญญาอนุญาตของรหัสใน PyThaiNLP เป็น [Apache License 2.0](https://github.com/PyThaiNLP/pythainlp/blob/dev/LICENSE) สามารถนำไปใช้งานทั้งส่วนตัวและเพื่อการค้าได้โดยไม่มีค่าใช้จ่าย สัญญาอนุญาตของชุดข้อมูล (dataset) ที่สร้างโดยโครงการ PyThaiNLP ใช้สัญญาอนุญาต CC-0 ส่วนสัญญาอนุญาตของชุดข้อมูลอื่นๆ ที่โครงการเผยแพร่ต่อ เป็นตามที่ระบุไว้ในชุดข้อมูลนั้นๆ
 
 ### Q: PyThaiNLP มีความเป็นมาอย่างไร
 
