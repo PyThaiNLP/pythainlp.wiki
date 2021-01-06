@@ -176,7 +176,7 @@ no ideas
 
 **Intended Use**
 - Part of speech for Thai.
-- Not suitable for other language or other domain of orchid corpus.
+- Not suitable for other language or other domain of LST20 corpus.
 
 **Factors**
 - Based on known problems with thai natural Language processing.
