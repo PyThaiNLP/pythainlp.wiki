@@ -164,4 +164,65 @@ no ideas
 
 - Thai word token only
 
+### LST20 perceptron
+**Model Details**
+- Developer: Wannaphong Phatthiyaphaibun
+- Model date: 2020-8-11
+- Model version: 1.0
+- Used in PyThaiNLP version: 2.2.5 +
+- perceptron model
+- License: CC0
+- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_lst20_pythainlp.ipynb
+
+**Intended Use**
+- Part of speech for Thai.
+- Not suitable for other language or other domain of orchid corpus.
+
+**Factors**
+- Based on known problems with thai natural Language processing.
+
+**Metrics**
+- Evaluation metrics include precision, recall and f1-score.
+
+**Training Data**
+
+LST20 Corpus Train set
+
+**Evaluation Data**
+
+LST20 Corpus Test set
+
+**Quantitative Analyses**
+```
+              precision    recall  f1-score   support
+
+          AJ       0.90      0.87      0.88      4403
+          AV       0.88      0.79      0.83      6722
+          AX       0.95      0.94      0.95      7556
+          CC       0.94      0.97      0.95     17613
+          CL       0.87      0.85      0.86      3739
+          FX       0.99      0.99      0.99      6918
+          IJ       1.00      0.25      0.40         4
+          NG       1.00      1.00      1.00      1694
+          NN       0.97      0.98      0.98     58568
+          NU       0.98      0.98      0.98      6256
+          PA       0.88      0.89      0.88       194
+          PR       0.88      0.85      0.86      2139
+          PS       0.94      0.93      0.94     10886
+          PU       1.00      1.00      1.00     37973
+          VV       0.95      0.97      0.96     42586
+          XX       0.00      0.00      0.00        27
+
+    accuracy                           0.96    207278
+   macro avg       0.88      0.83      0.84    207278
+weighted avg       0.96      0.96      0.96    207278
+```
+
+**Ethical Considerations**
+no ideas
+
+**Caveats and Recommendations**
+
+- Thai word token only
+
 [^ Back to top](#index)
