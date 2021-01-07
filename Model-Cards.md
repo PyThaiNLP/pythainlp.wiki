@@ -65,7 +65,7 @@ no ideas
 - Model date: 2020-05-09
 - Model version: 1.0
 - Used in PyThaiNLP version: 2.2 +
-- Filename: `~/pythainlp-data/sentenceseg_crfcut.model`
+- Filename: `pythainlp/corpus/sentenceseg_crfcut.model`
 - GitHub: https://github.com/vistec-AI/crfcut
 - CRF Model
 - License: CC0
