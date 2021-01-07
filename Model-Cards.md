@@ -13,6 +13,7 @@ These model cards contain technical details of the models developed and used in 
 - Model date: 2020-10-03
 - Model version: 0.2
 - Used in PyThaiNLP version: 2.2.4 +
+- Filename: `~/pythainlp-data/cls-v0.2.crfsuite`
 - GitHub: https://github.com/PyThaiNLP/pythainlp/pull/479
 - CRF Model
 - License: CC0
@@ -63,6 +64,7 @@ no ideas
 - Model date: 2020-5-21
 - Model version: 1.4
 - Used in PyThaiNLP version: 2.2 +
+- Filename: `~/pythainlp-data/thai-ner-1-4.crfsuite`
 - CRF Model
 - License: CC0
 - GitHub for Thai NER 1.4 (Data and train notebook): https://github.com/wannaphong/thai-ner/tree/master/model/1.4
@@ -133,6 +135,7 @@ no ideas
 - Model date: 2018-5-15
 - Model version: 1.0
 - Used in PyThaiNLP version: 1.7 +
+- Filename: `pythainlp/corpus/pos_orchid_perceptron.json`
 - perceptron model
 - License: CC0
 - train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_orchid_postag_pythainlp.ipynb
@@ -168,8 +171,9 @@ no ideas
 **Model Details**
 - Developer: Wannaphong Phatthiyaphaibun
 - Model date: 2020-8-11
-- Model version: 1.0
+- Model version: 0.2.3
 - Used in PyThaiNLP version: 2.2.5 +
+- Filename: `pythainlp/corpus/pos_lst20_perceptron-v0.2.3.json`
 - perceptron model
 - License: CC0
 - train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_lst20_pythainlp.ipynb
