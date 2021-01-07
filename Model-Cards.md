@@ -6,6 +6,7 @@ These model cards contain technical details of the models developed and used in 
 - [CRFcut](#crfcut)
 - [Thai NER](#thai-ner)
 - [Part of speech](#part-of-speech)
+- [Thai W2P](#thai-w2p)
 
 ## LST20 CLS
 ### v0.2
