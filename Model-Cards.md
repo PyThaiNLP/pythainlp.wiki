@@ -3,6 +3,7 @@ These model cards contain technical details of the models developed and used in 
 
 ## Index
 - [LST20 CLS](#lst20-cls)
+- [CRFcut](#crfcut)
 - [Thai NER](#thai-ner)
 - [Part of speech](#part-of-speech)
 
@@ -53,6 +54,44 @@ no ideas
 **Caveats and Recommendations**
 
 - The user must perform word segmentation first before using this model.
+- Thai text only
+
+[^ Back to top](#index)
+
+## CRFcut
+### v1.0
+**Model Details**
+- Developer: Chonlapat Patanajirasit
+- Model date: 2020-05-09
+- Model version: 1.0
+- Used in PyThaiNLP version: 2.2 +
+- Filename: `~/pythainlp-data/sentenceseg_crfcut.model`
+- GitHub: https://github.com/vistec-AI/crfcut
+- CRF Model
+- License: CC0
+
+**Intended Use**
+- Segmenting Thai text into sentences.
+
+**Factors**
+- Based on known problems with thai natural Language processing.
+
+**Metrics**
+- Evaluation metrics include precision, recall and f1-score.
+
+**Training Data**
+?
+
+**Evaluation Data**
+?
+
+**Quantitative Analyses**
+?
+**Ethical Considerations**
+no ideas
+
+**Caveats and Recommendations**
+
 - Thai text only
 
 [^ Back to top](#index)
