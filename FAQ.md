@@ -4,7 +4,7 @@ Frequently Asked Questions about PyThaiNLP
 
 ### Q: What is PyThaiNLP?
 
-A: PyThaiNLP is a Python library for Thai natural language processing. The library provides functions like word tokenization, part-of-speech tagging, transliteration, soundex generation, and spell checking.
+A: PyThaiNLP (Py-Thai-N-L-P) is a Python library for Thai natural language processing. The library provides functions like word tokenization, part-of-speech tagging, transliteration, soundex generation, and spell checking.
 
 ### Q: What license does PyThaiNLP use?
 
