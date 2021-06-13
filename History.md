@@ -61,7 +61,15 @@
 - 9 ธันวาคม นำเสนอ AttaCut ที่ NeurIPS 2019 - [AttaCut: A Fast and Accurate Neural Thai Word Segmenter](https://arxiv.org/abs/1911.07056)
 - 10 ธันวาคม [PyThaiNLP 2.1](https://github.com/PyThaiNLP/pythainlp/releases/tag/2.1)
 
-**กำลังรอเพิ่มเติมข้อมูล**
+### 2020
+- 24 มิ.ย. [PyThaiNLP 2.2](https://github.com/PyThaiNLP/pythainlp/releases/tag/v2.2.0)
+
+(กำลังรอข้อมูลเพิ่มเติม)
+
+### 2021
+- 9 พ.ค. คุณ Thanathip Suntorntip @Gorlph ได้เข้าร่วมทีม PyThaiNLP โดยเป็นผู้ดูแล [oxidized-thainlp](https://github.com/PyThaiNLP/oxidized-thainlp)
+
+(กำลังรอข้อมูลเพิ่มเติม)
 
 # ประวัติจากโพสต์บน Facebook
 - [1 ปี PyThaiNLP](https://www.facebook.com/photo.php?fbid=1910766802495531&set=a.1520833548155527)
