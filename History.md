@@ -67,7 +67,7 @@
 (กำลังรอข้อมูลเพิ่มเติม)
 
 ### 2021
-- 9 พ.ค. คุณ Thanathip Suntorntip @Gorlph ได้เข้าร่วมทีม PyThaiNLP โดยเป็นผู้ดูแล [oxidized-thainlp](https://github.com/PyThaiNLP/oxidized-thainlp)
+- 9 พ.ค. คุณ Thanathip Suntorntip @Gorlph ได้เข้าร่วมทีม PyThaiNLP โดยเป็นผู้ดูแล [oxidized-thainlp](https://github.com/PyThaiNLP/nlpo3)
 
 (กำลังรอข้อมูลเพิ่มเติม)
 
