@@ -362,6 +362,93 @@ no ideas
 
 [^ Back to top](#index)
 
+### UD_Thai-PUD Part-of-speech
+#### v0.1
+
+**Model Details**
+
+- Developer: Wannaphong Phatthiyaphaibun
+- Model date: 2018-4-15
+- Model version: 0.1
+- Used in PyThaiNLP version: 1.7 - 2.3
+- Filename: `pythainlp/corpus/pos_ud_unigram.json` and `pythainlp/corpus/pos_ud_unigram.json`
+- unigram model & perceptron model
+- License: CC0
+- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_lst20_pythainlp.ipynb
+
+**Intended Use**
+- Part of speech for Thai.
+- Not suitable for other language or other domain of UD_Thai-PUD corpus.
+
+**Factors**
+- Based on known problems with thai natural Language processing.
+
+**Metrics**
+None
+
+**Training Data**
+
+UD_Thai-PUD v2.2 https://github.com/UniversalDependencies/UD_Thai-PUD/releases/tag/r2.2
+
+**Evaluation Data**
+
+None
+
+**Quantitative Analyses**
+None
+
+**Ethical Considerations**
+no ideas
+
+**Caveats and Recommendations**
+
+- Thai word token only
+
+[^ Back to top](#index)
+
+#### v0.2
+
+**Model Details**
+
+- Developer: Wannaphong Phatthiyaphaibun
+- Model date: 2021-7-31
+- Model version: 0.2
+- Used in PyThaiNLP version: 2.4 +
+- Filename: `pythainlp/corpus/pos_ud_unigram-v0.2.json` and `pythainlp/corpus/pos_ud_unigram-v0.2.json`
+- unigram model & perceptron model
+- License: CC0
+- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_lst20_pythainlp-v0.2.ipynb
+
+**Intended Use**
+- Part of speech for Thai.
+- Not suitable for other language or other domain of UD_Thai-PUD corpus.
+
+**Factors**
+- Based on known problems with thai natural Language processing.
+
+**Metrics**
+None
+
+**Training Data**
+
+UD_Thai-PUD v2.8 https://github.com/UniversalDependencies/UD_Thai-PUD/releases/tag/r2.8
+
+**Evaluation Data**
+
+None
+
+**Quantitative Analyses**
+None
+
+**Ethical Considerations**
+no ideas
+
+**Caveats and Recommendations**
+
+- Thai word token only
+
+[^ Back to top](#index)
+
 ## Thai W2P
 
 **Model Details**
