@@ -417,6 +417,7 @@ no ideas
 - Filename: `pythainlp/corpus/pos_ud_unigram-v0.2.json` and `pythainlp/corpus/pos_ud_unigram-v0.2.json`
 - unigram model & perceptron model
 - License: CC0
+- GitHub: https://github.com/PyThaiNLP/pythainlp/pull/603
 - train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_ud_thai_pud_pythainlp-v0.2.ipynb
 
 **Intended Use**
