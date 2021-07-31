@@ -374,7 +374,7 @@ no ideas
 - Filename: `pythainlp/corpus/pos_ud_unigram.json` and `pythainlp/corpus/pos_ud_unigram.json`
 - unigram model & perceptron model
 - License: CC0
-- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_lst20_pythainlp.ipynb
+- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_ud_thai_pud_pythainlp.ipynb
 
 **Intended Use**
 - Part of speech for Thai.
@@ -417,7 +417,7 @@ no ideas
 - Filename: `pythainlp/corpus/pos_ud_unigram-v0.2.json` and `pythainlp/corpus/pos_ud_unigram-v0.2.json`
 - unigram model & perceptron model
 - License: CC0
-- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_lst20_pythainlp-v0.2.ipynb
+- train notebook: https://github.com/PyThaiNLP/pythainlp_notebook/blob/master/postag/train_ud_thai_pud_pythainlp-v0.2.ipynb
 
 **Intended Use**
 - Part of speech for Thai.
