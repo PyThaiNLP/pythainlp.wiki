@@ -18,6 +18,14 @@ A: [Contributing to PyThaiNLP](https://github.com/PyThaiNLP/pythainlp/blob/dev/C
 
 A: https://github.com/PyThaiNLP/pythainlp/wiki/newmm-tokenization
 
+### Q: How to install PyThaiNLP
+
+A: https://pythainlp.github.io/dev-docs/notes/installation.html
+
+### Q: How to set the environment variables of each executor node in a distributed environment?
+
+A: https://github.com/PyThaiNLP/pythainlp/issues/475
+
 ## ภาษาไทย
 
 คำถามที่พบบ่อยเกี่ยวกับ PyThaiNLP
@@ -37,5 +45,12 @@ A: ดูแนวทางการช่วยพัฒนาที่ [Contri
 ### Q: ตัวตัดคำ newmm คืออะไร?
 
 A: https://github.com/PyThaiNLP/pythainlp/wiki/newmm-tokenization
+
+### Q: ติดตั้ง PyThaiNLP ได้อย่างไร?
+
+A: https://pythainlp.github.io/dev-docs/notes/installation.html
+
+### Q: มีวิธีการตั้งค่า environment variables สำหรับทุกโหนดใน distributed environment อย่างไร?
+
 
 ...รอเพิ่มเติมข้อมูล...
