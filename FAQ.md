@@ -52,5 +52,6 @@ A: https://pythainlp.github.io/dev-docs/notes/installation.html
 
 ### Q: มีวิธีการตั้งค่า environment variables สำหรับทุกโหนดใน distributed environment อย่างไร?
 
+A: https://github.com/PyThaiNLP/pythainlp/issues/475
 
 ...รอเพิ่มเติมข้อมูล...
